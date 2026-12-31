@@ -1,7 +1,7 @@
 # Pinned by digest, not by tag: `python:3.13-slim` and `uv:latest` are both mutable, so a clone-and-build
 # today fetches a different binary than a build last week, as root, with no record of which one. The tag
 # stays beside the digest because a digest alone tells a reader nothing about what they are building on.
-FROM python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90
+FROM python:3.13-slim@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f
 
 COPY --from=ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 /uv /bin/uv
 
